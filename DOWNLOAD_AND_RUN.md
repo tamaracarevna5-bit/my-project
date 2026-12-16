@@ -10,9 +10,11 @@
 
 Сайт открывается в браузере. Для поиска в интернете, ИИ-функций и внешних ссылок понадобится подключение к интернету.
 
+Если сайт ещё не опубликован, откройте репозиторий на GitHub и перейдите в **Settings → Pages**. В разделе **Build and deployment** выберите **Deploy from a branch**, затем укажите ветку **master** и папку **/(root)** и нажмите **Save**. Подождите несколько минут и откройте ссылку выше. Если Pages уже настроен, менять параметры не требуется.
+
 ## Скачать файл
 
-1. Скачайте [`index.html` напрямую](https://raw.githubusercontent.com/tamaracarevna5-bit/my-project/curly-winner/index.html) или откройте [`index.html` в репозитории](https://github.com/tamaracarevna5-bit/my-project/blob/curly-winner/index.html) и нажмите **Download raw file** (значок скачивания).
+1. Скачайте [`index.html` напрямую](https://raw.githubusercontent.com/tamaracarevna5-bit/my-project/master/index.html) или откройте [`index.html` в репозитории](https://github.com/tamaracarevna5-bit/my-project/blob/master/index.html) и нажмите **Download raw file** (значок скачивания).
 2. Убедитесь, что файл называется `index.html` и имеет расширение `.html`.
 3. Найдите скачанный `index.html` и откройте его двойным щелчком. Если система спросит, выберите браузер.
 
